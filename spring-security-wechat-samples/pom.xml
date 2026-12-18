@@ -16,6 +16,9 @@
 	<packaging>pom</packaging>
 	<name>Spring Security WeChat Samples</name>
 	<description>Spring Security WeChat Samples.</description>
+	<properties>
+		<skipPublishing>true</skipPublishing>
+	</properties>
 	<modules>
 		<module>spring-security-wechat-samples-helloworld</module>
 	</modules>
