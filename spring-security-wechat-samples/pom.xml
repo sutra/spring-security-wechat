@@ -9,13 +9,16 @@
 	<parent>
 		<groupId>org.oxerr.spring.security.wechat</groupId>
 		<artifactId>spring-security-wechat</artifactId>
-		<version>1.0.1-SNAPSHOT</version>
+		<version>1.0.1</version>
 	</parent>
 	<groupId>org.oxerr.spring.security.wechat.samples</groupId>
 	<artifactId>spring-security-wechat-samples</artifactId>
 	<packaging>pom</packaging>
 	<name>Spring Security WeChat Samples</name>
 	<description>Spring Security WeChat Samples.</description>
+	<properties>
+		<skipPublishing>true</skipPublishing>
+	</properties>
 	<modules>
 		<module>spring-security-wechat-samples-helloworld</module>
 	</modules>

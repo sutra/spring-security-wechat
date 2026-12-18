@@ -7,9 +7,10 @@
 	<parent>
 		<groupId>org.oxerr.spring.security.wechat</groupId>
 		<artifactId>spring-security-wechat</artifactId>
-		<version>1.0.1-SNAPSHOT</version>
+		<version>1.0.1</version>
 	</parent>
 	<artifactId>spring-security-wechat-coverage</artifactId>
+	<packaging>pom</packaging>
 	<name>Spring Security WeChat Coverage</name>
 	<description>Compute aggregated test code coverage.</description>
 	<properties>
@@ -17,6 +18,7 @@
 		<maven.deploy.skip>true</maven.deploy.skip>
 		<gpg.skip>true</gpg.skip>
 		<skipNexusStagingDeployMojo>true</skipNexusStagingDeployMojo>
+		<skipPublishing>true</skipPublishing>
 	</properties>
 	<build>
 		<plugins>
