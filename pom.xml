@@ -65,11 +65,6 @@
 					<artifactId>cobertura-maven-plugin</artifactId>
 					<version>2.7</version>
 				</plugin>
-				<plugin>
-					<groupId>org.codehaus.mojo</groupId>
-					<artifactId>findbugs-maven-plugin</artifactId>
-					<version>3.0.3</version>
-				</plugin>
 			</plugins>
 		</pluginManagement>
 	</build>
@@ -81,10 +76,6 @@
 				<configuration>
 					<show>private</show>
 				</configuration>
-			</plugin>
-			<plugin>
-				<groupId>org.codehaus.mojo</groupId>
-				<artifactId>findbugs-maven-plugin</artifactId>
 			</plugin>
 		</plugins>
 	</reporting>
