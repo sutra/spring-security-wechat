@@ -9,7 +9,7 @@
 	<parent>
 		<groupId>org.oxerr.spring.security.wechat.samples</groupId>
 		<artifactId>spring-security-wechat-samples</artifactId>
-		<version>1.0.0-SNAPSHOT</version>
+		<version>1.0.0</version>
 	</parent>
 	<artifactId>spring-security-wechat-samples-helloworld</artifactId>
 	<properties>

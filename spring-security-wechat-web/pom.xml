@@ -9,7 +9,7 @@
 	<parent>
 		<groupId>org.oxerr.spring.security.wechat</groupId>
 		<artifactId>spring-security-wechat</artifactId>
-		<version>1.0.0-SNAPSHOT</version>
+		<version>1.0.0</version>
 	</parent>
 	<artifactId>spring-security-wechat-web</artifactId>
 	<name>Spring Security WeChat Web</name>
