@@ -21,7 +21,7 @@
 	<inceptionYear>2016</inceptionYear>
 	<properties>
 		<maven.compiler.release>17</maven.compiler.release>
-		<spring-security.version>6.5.11</spring-security.version>
+		<spring-security.version>7.0.9</spring-security.version>
 	</properties>
 	<modules>
 		<module>spring-security-wechat-core</module>
@@ -84,7 +84,7 @@
 			<dependency>
 				<groupId>jakarta.servlet</groupId>
 				<artifactId>jakarta.servlet-api</artifactId>
-				<version>6.0.0</version>
+				<version>6.1.0</version>
 			</dependency>
 			<dependency>
 				<groupId>org.junit</groupId>
