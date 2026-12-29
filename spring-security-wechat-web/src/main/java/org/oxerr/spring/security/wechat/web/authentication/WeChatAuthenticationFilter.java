@@ -11,10 +11,11 @@ import jakarta.servlet.http.HttpServletResponse;
 
 import org.oxerr.spring.security.wechat.authentication.WeChatAuthenticationToken;
 import org.oxerr.spring.security.wechat.core.AuthDenyException;
+import org.springframework.http.HttpMethod;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.AuthenticationException;
 import org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter;
-import org.springframework.security.web.util.matcher.AntPathRequestMatcher;
+import org.springframework.security.web.servlet.util.matcher.PathPatternRequestMatcher;
 import org.springframework.util.Assert;
 
 public class WeChatAuthenticationFilter extends AbstractAuthenticationProcessingFilter {
@@ -23,7 +24,7 @@ public class WeChatAuthenticationFilter extends AbstractAuthenticationProcessing
 	private final WeChatService weChatService;
 
 	public WeChatAuthenticationFilter(WeChatService weChatService) {
-		super(new AntPathRequestMatcher("/login/wechat", "GET"));
+		super(PathPatternRequestMatcher.pathPattern(HttpMethod.GET, "/login/wechat"));
 		this.weChatService = weChatService;
 	}
 

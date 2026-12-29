@@ -1,6 +1,9 @@
 package org.oxerr.spring.security.wechat.authentication;
 
+import java.util.Collection;
+
 import org.springframework.security.authentication.AbstractAuthenticationToken;
+import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
 
 public class WeChatAuthenticationToken
@@ -12,7 +15,7 @@ public class WeChatAuthenticationToken
 	private String code;
 
 	public WeChatAuthenticationToken(String code) {
-		super(null);
+		super((Collection<? extends GrantedAuthority>) null);
 		this.userDetails = null;
 		this.code = code;
 

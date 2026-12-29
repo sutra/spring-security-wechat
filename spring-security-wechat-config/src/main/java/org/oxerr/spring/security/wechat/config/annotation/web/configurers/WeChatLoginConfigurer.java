@@ -4,10 +4,11 @@ import org.oxerr.spring.security.wechat.authentication.WeChatAuthenticationProvi
 import org.oxerr.spring.security.wechat.core.userdetails.WeChatUserDetailsService;
 import org.oxerr.spring.security.wechat.web.authentication.WeChatAuthenticationFilter;
 import org.oxerr.spring.security.wechat.web.authentication.WeChatService;
+import org.springframework.http.HttpMethod;
 import org.springframework.security.config.annotation.web.HttpSecurityBuilder;
 import org.springframework.security.config.annotation.web.configurers.AbstractAuthenticationFilterConfigurer;
 import org.springframework.security.web.authentication.logout.LogoutFilter;
-import org.springframework.security.web.util.matcher.AntPathRequestMatcher;
+import org.springframework.security.web.servlet.util.matcher.PathPatternRequestMatcher;
 import org.springframework.security.web.util.matcher.RequestMatcher;
 
 public final class WeChatLoginConfigurer<H extends HttpSecurityBuilder<H>>
@@ -29,7 +30,7 @@ public final class WeChatLoginConfigurer<H extends HttpSecurityBuilder<H>>
 	 * {@inheritDoc}
 	 */
 	@Override
-	public void configure(H http) throws Exception {
+	public void configure(H http) {
 
 		// Make sure the filter be registered in
 		// org.springframework.security.config.annotation.web.builders.FilterComparator
@@ -47,7 +48,7 @@ public final class WeChatLoginConfigurer<H extends HttpSecurityBuilder<H>>
 	 * {@inheritDoc}
 	 */
 	@Override
-	public void init(H http) throws Exception {
+	public void init(H http) {
 		super.init(http);
 
 		WeChatAuthenticationProvider authenticationProvider = new WeChatAuthenticationProvider(weChatUserDetailsService);
@@ -61,7 +62,7 @@ public final class WeChatLoginConfigurer<H extends HttpSecurityBuilder<H>>
 	@Override
 	protected RequestMatcher createLoginProcessingUrlMatcher(
 			String loginProcessingUrl) {
-		return new AntPathRequestMatcher(loginProcessingUrl, "GET");
+		return PathPatternRequestMatcher.pathPattern(HttpMethod.GET, loginProcessingUrl);
 	}
 
 }
